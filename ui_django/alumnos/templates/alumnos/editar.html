@@ -1,0 +1,11 @@
+<!doctype html>
+<html><body>
+  <h1>Editar alumno #{{ alumno.id }}</h1>
+  <form method="post">{% csrf_token %}
+    <p>Nombre: <input name="nombre" value="{{ alumno.nombre }}" required></p>
+    <p>Edad: <input name="edad" type="number" min="1" value="{{ alumno.edad }}" required></p>
+    <p>Correo: <input name="correo" type="email" value="{{ alumno.correo }}" required></p>
+    <button type="submit">Actualizar</button>
+  </form>
+  <p><a href="{% url 'lista' %}">Volver</a></p>
+</body></html>

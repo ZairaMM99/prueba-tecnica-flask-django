@@ -1,0 +1,11 @@
+<!doctype html>
+<html><body>
+  <h1>Crear alumno</h1>
+  <form method="post">{% csrf_token %}
+    <p>Nombre: <input name="nombre" required></p>
+    <p>Edad: <input name="edad" type="number" min="1" required></p>
+    <p>Correo: <input name="correo" type="email" required></p>
+    <button type="submit">Guardar</button>
+  </form>
+  <p><a href="{% url 'lista' %}">Volver</a></p>
+</body></html>

@@ -1,0 +1,159 @@
+{
+	"info": {
+		"_postman_id": "5325d9e7-3aff-4917-bc95-55f01a3bdfbb",
+		"name": "Crud",
+		"description": "# API Estudiantes (Flask)\n\nEsta colección contiene los endpoints CRUD del proyecto técnico **Estudiantes API**, desarrollada con Flask y SQLAlchemy.\n\n### Endpoints incluidos:\n\n- `GET /estudiantes` → Lista todos los estudiantes.\n    \n- `GET /estudiantes/` → Obtiene un estudiante por su ID.\n    \n- `POST /estudiantes` → Crea un nuevo estudiante.\n    \n- `PUT /estudiantes/` → Actualiza un estudiante existente.\n    \n- `DELETE /estudiantes/` → Elimina un estudiante.\n    \n\n### Formato JSON esperado:\n\n\\`\\`\\`json  \n{  \n\"nombre\": \"Juan Pérez\",  \n\"edad\": 25,  \n\"correo\": \"[juanperez@mail.com](https://mailto:juanperez@mail.com)\"  \n}\n\n## Autora\n\n- _Nombre:_ Zaira Edith Macías Marín\n    \n- _Rol:_ Desarrolladora Python / Candidata Prueba Técnica\n    \n- _Proyecto:_ Prueba Técnica DIGAMMA – CRUD Estudiantes\n    \n- _Correo:_ zairaedithmaciasmarin@gmail.com\n    \n- _Entorno:_ Local ([http://127.0.0.1:5000](http://127.0.0.1:5000))\n    \n- _Fecha:_ Octubre 2025",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "11842127"
+	},
+	"item": [
+		{
+			"name": "Estudiantes",
+			"item": [
+				{
+					"name": "GET - Obtener estudiante",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"correo\": \"zairaedithmaciasmarin@gmail.com\",\r\n    \"edad\": 25,\r\n    \"nombre\": \"Zaira Macias\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/estudiantes/1",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"estudiantes",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "GET - Listar estudiantes",
+					"request": {
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/estudiantes",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"estudiantes"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "PUT - Actualizar estudiante",
+					"request": {
+						"method": "PUT",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"correo\": \"zairaedithmaciasmarin@gmail.com\",\r\n    \"edad\": 26,\r\n    \"nombre\": \"Zaira Macias\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/estudiantes/1",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"estudiantes",
+								"1"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "DELETE - Eliminar estudiante",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"url": {
+							"raw": "http://127.0.0.1:5000/estudiantes/7",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"estudiantes",
+								"7"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "POST - Crear estudiante",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"correo\": \"edithmaciasmarin@gmail.com\",\r\n    \"edad\": 25,\r\n    \"nombre\": \"Edith Macias\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "http://127.0.0.1:5000/estudiantes",
+							"protocol": "http",
+							"host": [
+								"127",
+								"0",
+								"0",
+								"1"
+							],
+							"port": "5000",
+							"path": [
+								"estudiantes"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}

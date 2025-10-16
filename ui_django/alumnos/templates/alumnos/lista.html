@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head><meta charset="utf-8"><title>Alumnos</title></head>
+<body>
+  <h1>Alumnos</h1>
+  <p><a href="{% url 'crear' %}">+ Crear alumno</a></p>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>ID</th><th>Nombre</th><th>Edad</th><th>Correo</th><th>Acciones</th></tr>
+    {% for a in alumnos %}
+      <tr>
+        <td>{{ a.id }}</td>
+        <td>{{ a.nombre }}</td>
+        <td>{{ a.edad }}</td>
+        <td>{{ a.correo }}</td>
+        <td>
+          <a href="{% url 'editar' a.id %}">Editar</a> |
+          <a href="{% url 'borrar' a.id %}">Borrar</a>
+        </td>
+      </tr>
+    {% empty %}
+      <tr><td colspan="5">Sin datos</td></tr>
+    {% endfor %}
+  </table>
+</body>
+</html>
